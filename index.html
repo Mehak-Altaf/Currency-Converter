@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Currency Converter</title>
+    <link href="style.css" rel="stylesheet">
+</head>
+<body>
+<div class="container">
+    <h2>Currency Converter</h2>
+    <form>
+        <div class="amount">
+            <p>Enter Amount</p>
+            <input value="100" type="text"/>
+        </div>
+        
+        <div class="dropdown-container">
+            <div class="from">
+                <p>From</p>
+                <div class="select-container">
+                    <img src="https://flagsapi.com/US/flat/64.png" alt="US Flag"/>
+                    <select name="from">
+                        <option value="USD">USD 🇺🇸</option>
+                        <option value="PKR">PKR 🇵🇰</option>
+                        <option value="INR">INR 🇮🇳</option>
+                        <option value="EUR">EUR 🇪🇺</option>
+                    </select>
+                </div>
+            </div>
+            
+            <div class="swap-icon" onclick="swapCurrencies()">⇄</div>
+            
+            <div class="to">
+                <p>To</p>
+                <div class="select-container">
+                    <img src="https://flagsapi.com/PK/flat/64.png" alt="Pakistan Flag"/>
+                    <select name="to">
+                        <option value="USD">USD 🇺🇸</option>
+                        <option value="PKR">PKR 🇵🇰</option>
+                        <option value="INR">INR 🇮🇳</option>
+                        <option value="EUR">EUR 🇪🇺</option>
+                    </select>
+                </div>
+            </div>
+        </div>
+        
+        <div class="msg">1 USD = 285 PKR</div>
+        <button type="button">Get Exchange Rate</button>
+    </form>
+</div>
+<script src="currencylist.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
